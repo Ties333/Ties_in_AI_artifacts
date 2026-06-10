@@ -1,0 +1,31 @@
+# Privacy Policy for Best Kept Sherpa by Ties in AI
+
+Last updated: 10-06-2026
+This GPT helps users with festival recommendations by combining festival schedule information, stage information and weather forecasts.
+
+## Data we process
+
+When the weather function is used, this GPT may send a request to the Open-Meteo API containing:
+
+* fixed festival location coordinates;
+* date and time range;
+* timezone;
+* requested weather variables, such as rain, temperature, wind and precipitation probability.
+
+This GPT does not intentionally send names, email addresses, account details or other personal information to Open-Meteo.
+
+## External service
+
+This GPT uses the Open-Meteo API to retrieve weather forecast data. Open-Meteo processes the request in order to return weather information.
+
+## How the data is used
+
+Weather data is used only to improve festival recommendations, for example by suggesting covered stages when rain is likely.
+
+## Data storage
+
+The creator of this GPT does not store personal data through this Action.
+
+## Contact
+
+For questions about this privacy policy, contact: bksherpa@gmail.com
